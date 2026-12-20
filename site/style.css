@@ -1,0 +1,16 @@
+:root{--bg:#f6f1e7;--card:#fffdf8;--fg:#2d2d2f;--mute:#76736b;--em:#0f5f4a;--line:#e4dccb}
+[data-theme=dark]{--bg:#17201d;--card:#1f2a26;--fg:#ece6d8;--mute:#9aa59f;--em:#4fc3a0;--line:#2f3d38}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 Manrope,system-ui,sans-serif;max-width:860px;margin:auto;padding:0 16px 48px}
+header{display:flex;justify-content:space-between;align-items:center;padding:24px 0 8px}h1{margin:0;font-size:1.6rem;font-weight:800}
+#stat{margin:4px 0 0;color:var(--mute);font-size:.9rem}button{font:inherit;cursor:pointer;color:var(--fg);background:none;border:1px solid var(--line);border-radius:8px;padding:6px 12px}
+button:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:2px solid var(--em);outline-offset:2px}
+nav{display:flex;gap:8px;margin:12px 0;overflow-x:auto}nav button.on{background:var(--em);border-color:var(--em);color:#fff}
+#q{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0;display:grid;gap:8px}
+article img{width:100%;max-height:220px;object-fit:cover;border-radius:6px}
+.ar{font:700 1.6rem/2.1 Amiri,"Noto Naskh Arabic",serif;direction:rtl;text-align:right;margin:0}
+.ru{margin:0;font-weight:600}.sum{font:1.15rem/1.9 Amiri,serif;direction:rtl;color:var(--mute)}.meta{color:var(--mute);font-size:.85rem}
+.act{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.act a{color:var(--em);font-weight:600}
+iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:6px}audio{width:100%}textarea{width:100%;min-height:60px;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
+.empty{color:var(--mute);padding:32px 0;text-align:center}
+.w{cursor:pointer;border-bottom:1px dotted var(--em)}.w:hover{color:var(--em)}.wp{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;display:grid;gap:2px;font-size:.9rem}

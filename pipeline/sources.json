@@ -1,0 +1,12 @@
+{
+ "news": [
+  {"name": "Al Jazeera Arabic", "url": "https://www.aljazeera.net/rss"},
+  {"name": "BBC Arabic", "url": "https://feeds.bbci.co.uk/arabic/rss.xml"}
+ ],
+ "videos": [
+  {"name": "Al Jazeera Arabic", "channel_id": "UCfiwzLy-8yKzIbsmZTzxDgw"},
+  {"name": "Al Jazeera Mubasher", "channel_id": "UCCv1Pd24oPErw5S7zJWltnQ"},
+  {"name": "Al Jazeera Documentary", "channel_id": "UC0LSnqrwqtMwl2YwfUpO66g"}
+ ],
+ "artists": ["Fairuz", "Dalida", "Saint Levant", "Hamid El Shaeri", "TUL8TE"]
+}
