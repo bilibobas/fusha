@@ -64,6 +64,22 @@
   "fetched_at": "2026-12-22T05:03:30+00:00"
  },
  {
+  "id": "078e4cc7761ac08e",
+  "type": "music",
+  "title": "SO WHAT?  / زي القمر بتغيب",
+  "title_ar": "SO WHAT?  / زي القمر بتغيب",
+  "title_ru": "",
+  "artist": "Saint Levant",
+  "url": "https://music.apple.com/us/album/so-what-%D8%B2%D9%8A-%D8%A7%D9%84%D9%82%D9%85%D8%B1-%D8%A8%D8%AA%D8%BA%D9%8A%D8%A8/6803690367?i=6803690734&uo=4",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/cd/8a/32cd8abd-332b-e02d-c620-6aee00acf55b/mzaf_5454018611082098323.plus.aac.p.m4a",
+  "source": "Apple Music (iTunes API)",
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/eb/ad/0debad8e-3cc9-e09c-ddfb-1de93e3f0ecc/823375385400_Cover.jpg/400x400bb.jpg",
+  "genre": "Pop",
+  "country": "USA",
+  "published_at": "2026-08-21T12:00:00Z",
+  "fetched_at": "2026-12-23T05:03:55+00:00"
+ },
+ {
   "id": "7b8786f01bfa524a",
   "type": "music",
   "title": "Men Gheir Kalam",
@@ -142,6 +158,22 @@
   "country": "USA",
   "published_at": "2026-08-06T12:00:00Z",
   "fetched_at": "2026-12-20T20:16:15+00:00"
+ },
+ {
+  "id": "695b9bc498e04fe1",
+  "type": "music",
+  "title": "Ha'ak Alaya",
+  "title_ar": "Ha'ak Alaya",
+  "title_ru": "",
+  "artist": "TUL8TE",
+  "url": "https://music.apple.com/us/album/haak-alaya/6797576792?i=6797577228&uo=4",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/22/10/cf2210d9-e1a9-85aa-7995-b5fd17f49df8/mzaf_12776979824988430531.plus.aac.p.m4a",
+  "source": "Apple Music (iTunes API)",
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/2f/73/2d2f739c-eb8c-fd9e-c67a-f7704d3fb66e/cover.jpg/400x400bb.jpg",
+  "genre": "Arabic Pop",
+  "country": "USA",
+  "published_at": "2026-08-06T12:00:00Z",
+  "fetched_at": "2026-12-23T05:03:56+00:00"
  },
  {
   "id": "7a5629b66423e3f2",
@@ -352,6 +384,22 @@
   "fetched_at": "2026-12-20T20:16:15+00:00"
  },
  {
+  "id": "a8da76020642d757",
+  "type": "music",
+  "title": "Shedeeny",
+  "title_ar": "Shedeeny",
+  "title_ru": "",
+  "artist": "TUL8TE",
+  "url": "https://music.apple.com/us/album/shedeeny/1828447926?i=1828448360&uo=4",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/4c/b1/7e4cb14e-f1e2-5431-e2be-27a1e35d56dc/mzaf_16400820172024587988.plus.aac.p.m4a",
+  "source": "Apple Music (iTunes API)",
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4b/fd/a2/4bfda2f7-d1ca-f702-7be3-8e46b514005c/cover.jpg/400x400bb.jpg",
+  "genre": "Arabic Pop",
+  "country": "USA",
+  "published_at": "2025-07-31T12:00:00Z",
+  "fetched_at": "2026-12-23T05:03:56+00:00"
+ },
+ {
   "id": "9c2850509681caeb",
   "type": "music",
   "title": "KALAMANTINA /  كلمنتينا",
@@ -430,6 +478,22 @@
   "country": "USA",
   "published_at": "2024-11-25T12:00:00Z",
   "fetched_at": "2026-12-20T20:16:15+00:00"
+ },
+ {
+  "id": "1f42fa3035ffca0a",
+  "type": "music",
+  "title": "BERKA (BONUS)",
+  "title_ar": "BERKA (BONUS)",
+  "title_ru": "",
+  "artist": "HADY MOAMER, TUL8TE, R3 & Tayeb Santo",
+  "url": "https://music.apple.com/us/album/berka-bonus/6850831894?i=6850831906&uo=4",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/17/cb/2417cb08-24f7-4871-08c1-ce6adbec02a1/mzaf_18308674628624713829.plus.aac.p.m4a",
+  "source": "Apple Music (iTunes API)",
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/46/f5/c146f5cd-8670-66c6-1840-970ea7c0b299/215071.jpg/400x400bb.jpg",
+  "genre": "Hip-Hop/Rap",
+  "country": "USA",
+  "published_at": "2024-10-17T07:00:00Z",
+  "fetched_at": "2026-12-23T05:03:56+00:00"
  },
  {
   "id": "a5536572615f06ca",
