@@ -942,5 +942,21 @@
   "country": "USA",
   "published_at": "1968-12-01T12:00:00Z",
   "fetched_at": "2026-12-20T20:16:14+00:00"
+ },
+ {
+  "id": "93fb7d4515341079",
+  "type": "music",
+  "title": "Love in Portofino",
+  "title_ar": "Love in Portofino",
+  "title_ru": "",
+  "artist": "Dalida",
+  "url": "https://music.apple.com/us/album/love-in-portofino/1442427533?i=1442428263&uo=4",
+  "preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/63/a3/e063a3cb-cf6a-5702-e22f-6880b93b661a/mzaf_5320854661118544261.plus.aac.p.m4a",
+  "source": "Apple Music (iTunes API)",
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/67/3a/22/673a222d-26e5-62a8-0aed-56c1fb198bc1/06UMGIM28881.rgb.jpg/400x400bb.jpg",
+  "genre": "Pop",
+  "country": "USA",
+  "published_at": "1959-01-01T12:00:00Z",
+  "fetched_at": "2026-12-26T04:58:04+00:00"
  }
 ]
